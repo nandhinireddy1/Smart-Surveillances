@@ -1,0 +1,75 @@
+# Python bytecode / caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+env/
+venv/
+ENV/
+.venv/
+
+# Packaging / build
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Installer / pip
+pip-log.txt
+pip-delete-this-directory.txt
+
+# PyInstaller
+*.spec
+
+# Test / coverage
+.coverage
+.coverage.*
+.cache
+.pytest_cache/
+htmlcov/
+.tox/
+.nox/
+
+# IDEs / editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Secrets / env
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Database dumps / local DBs (adjust if you want to keep DB dumps in repo)
+database/*.sql
+*.sqlite
+*.db
+
+# Runtime/generated media & processing outputs (adjust to keep any you want tracked)
+static/process*/
+static/frame/
+static/photo/
+static/process1/
+static/process2/
+static/process3/
+static/process4/
+static/training/
+static/videos/
+static/*.log
+
+# Logs, PIDs, caches
+*.log
+*.pid
+
+# Backup files
+*~
+*.bak
+*.swp

@@ -1,0 +1,320 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+  <title>Smart Surveillance</title>
+
+  <link rel="shortcut icon" href="../static/assets/images/fav.png" type="image/x-icon" />
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700,800&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="../static/assets/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="../static/assets/css/all.min.css" />
+
+  <style>
+    :root{
+      --primary:#33ccc5;
+      --dark:#0f172a;
+      --muted:#64748b;
+      --border:#e2e8f0;
+      --bg:#f8fafc;
+    }
+
+    body{
+      font-family: "Open Sans", sans-serif;
+      background: var(--bg);
+      color:#111827;
+    }
+
+    /* Top bar */
+    .topbar{
+      background: #0b1220;
+      color: #cbd5e1;
+      font-size: 14px;
+      padding: 8px 0;
+    }
+    .topbar i{ color: var(--primary); }
+    .topbar a{ color:#cbd5e1; text-decoration:none; }
+    .topbar a:hover{ color:#fff; }
+
+    /* Navbar */
+    .navbar-custom{
+      background:#fff;
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 999;
+    }
+    .navbar-brand{
+      font-weight: 800;
+      letter-spacing: .5px;
+      color: var(--dark) !important;
+      display:flex;
+      align-items:center;
+      gap:10px;
+    }
+    .navbar-brand .logo-badge{
+      width: 38px;
+      height: 38px;
+      border-radius: 12px;
+      background: rgba(51,204,197,.15);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      color: var(--primary);
+      font-size: 18px;
+    }
+    .nav-link{
+      color: #111827 !important;
+      font-weight: 600;
+      padding: 10px 16px !important;
+    }
+    .nav-link:hover{
+      color: var(--primary) !important;
+    }
+
+    /* Login Section */
+    .login-section{
+      padding: 70px 0;
+      background: radial-gradient(900px circle at 15% 15%, rgba(51,204,197,.20), transparent 40%),
+                  radial-gradient(700px circle at 90% 30%, rgba(15,23,42,.10), transparent 40%);
+    }
+
+    .login-card{
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: 0 18px 45px rgba(2,6,23,.10);
+    }
+
+    .login-left{
+      background: linear-gradient(120deg, #0f172a, #111827);
+      color:#fff;
+      padding: 45px 35px;
+      height: 100%;
+    }
+    .login-left h2{
+      font-weight: 900;
+      margin-bottom: 10px;
+    }
+    .login-left p{
+      color:#cbd5e1;
+      line-height: 1.7;
+      margin-bottom: 18px;
+    }
+    .badge-soft{
+      display:inline-block;
+      padding: 7px 12px;
+      border-radius: 999px;
+      background: rgba(255,255,255,.08);
+      border: 1px solid rgba(255,255,255,.14);
+      font-size: 13px;
+      margin: 4px 6px 0 0;
+    }
+
+    .login-right{
+      padding: 45px 40px;
+    }
+
+    .form-title{
+      font-weight: 900;
+      color: var(--dark);
+      margin-bottom: 6px;
+    }
+    .form-sub{
+      color: var(--muted);
+      margin-bottom: 22px;
+    }
+
+    .form-control{
+      height: 48px;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      font-weight: 600;
+    }
+    .form-control:focus{
+      border-color: rgba(51,204,197,.6);
+      box-shadow: 0 0 0 .2rem rgba(51,204,197,.18);
+    }
+
+    .input-group-text{
+      border-radius: 14px 0 0 14px;
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--muted);
+    }
+
+    .btn-primary-custom{
+      width: 100%;
+      background: var(--primary);
+      border: 2px solid var(--primary);
+      color: #fff;
+      font-weight: 800;
+      border-radius: 14px;
+      padding: 11px 18px;
+      transition: .2s;
+    }
+    .btn-primary-custom:hover{
+      background: #26b9b2;
+      border-color:#26b9b2;
+      transform: translateY(-1px);
+    }
+
+    .small-note{
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 12px;
+    }
+
+    footer{
+      background:#0b1220;
+      color:#cbd5e1;
+      padding: 16px 0;
+    }
+
+    @media(max-width: 991px){
+      .login-right{ padding: 35px 25px; }
+      .login-left{ padding: 35px 25px; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <div class="container">
+      <div class="d-flex flex-wrap justify-content-between align-items-center">
+        <div class="d-flex align-items-center">
+          <span class="mr-3"><i class="fas fa-phone-alt mr-1"></i> +987 222 333</span>
+          <span><i class="fa fa-envelope mr-1"></i> smartcam@gmail.com</span>
+        </div>
+        <div>
+          <a href="#"><i class="fab fa-facebook-square mr-2"></i></a>
+          <a href="#"><i class="fab fa-twitter-square mr-2"></i></a>
+          <a href="#"><i class="fab fa-instagram mr-2"></i></a>
+          <a href="#"><i class="fab fa-linkedin mr-2"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-custom">
+    <div class="container">
+      <a class="navbar-brand" href="/">
+        <span class="logo-badge"><i class="fas fa-shield-alt"></i></span>
+        Smart Surveillance
+      </a>
+
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#mainMenu">
+        <span><i class="fas fa-bars"></i></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainMenu">
+        <ul class="navbar-nav ml-auto">
+          <li class="nav-item"><a class="nav-link" href="/">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="/monitor">Monitor</a></li>
+          <li class="nav-item"><a class="nav-link" href="/login_user">User</a></li>
+          <li class="nav-item"><a class="nav-link" href="/login_dept">Department</a></li>
+          <li class="nav-item"><a class="nav-link active" href="/login">Admin</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- LOGIN -->
+  <section class="login-section">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-10">
+          <div class="login-card">
+            <div class="row no-gutters">
+
+              <!-- Left info panel -->
+              <div class="col-lg-5">
+                <div class="login-left">
+                  <h2>Department</h2>
+                  <p>
+                    Secure login for authorized officers to manage monitoring,
+                    alerts, and incident logs.
+                  </p>
+
+                  <div class="mt-3">
+                    <span class="badge-soft"><i class="fas fa-lock mr-1"></i> Secure Access</span>
+                    <span class="badge-soft"><i class="fas fa-bell mr-1"></i> Alerts</span>
+                    <span class="badge-soft"><i class="fas fa-database mr-1"></i> Logs</span>
+                  </div>
+
+                  <div class="mt-4">
+                    <img src="../static/assets/images/camera.png" alt="Camera" style="max-width: 100%; opacity:.95;">
+                  </div>
+                </div>
+              </div>
+
+              <!-- Right form -->
+              <div class="col-lg-7">
+                <div class="login-right">
+                  <h3 class="form-title">Department Login</h3>
+                  <p class="form-sub">Enter your credentials to continue.</p>
+
+                  <form name="form1" method="post">
+                    <!-- Username -->
+                    <div class="form-group">
+                      <label class="font-weight-bold">Username</label>
+                      <div class="input-group">
+                        <div class="input-group-prepend">
+                          <span class="input-group-text"><i class="fas fa-user"></i></span>
+                        </div>
+                        <input type="text" name="uname" class="form-control" placeholder="Enter username" required>
+                      </div>
+                    </div>
+
+                    <!-- Password -->
+                    <div class="form-group">
+                      <label class="font-weight-bold">Password</label>
+                      <div class="input-group">
+                        <div class="input-group-prepend">
+                          <span class="input-group-text"><i class="fas fa-key"></i></span>
+                        </div>
+                        <input type="password" name="pass" class="form-control" placeholder="Enter password" required>
+                      </div>
+                    </div>
+
+                    <button type="submit" name="btn" class="btn btn-primary-custom">
+                      <i class="fas fa-sign-in-alt mr-2"></i> Login
+                    </button>
+					<span style="color:#FF0000">{{msg}}</span>
+                    
+                  </form>
+
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container d-flex flex-wrap justify-content-between align-items-center">
+      <div><b>Smart Surveillance</b> - Admin Portal</div>
+      <div>
+        <a href="#"><i class="fab fa-twitter mr-3"></i></a>
+        <a href="#"><i class="fab fa-facebook-f mr-3"></i></a>
+        <a href="#"><i class="fab fa-linkedin"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JS -->
+  <script src="../static/assets/js/jquery-3.2.1.min.js"></script>
+  <script src="../static/assets/js/popper.min.js"></script>
+  <script src="../static/assets/js/bootstrap.min.js"></script>
+
+</body>
+</html>
